@@ -1,31 +1,53 @@
-<div align="center"> <img src="./.github/header.svg" width="100%" alt="Ahmad Raihan Al-Biruni — Software Dev, Web Dev, Cyber, Fotografer" />
+<img src="./.github/banner.png" width="100%" alt="Ahmad Raihan Al-Biruni. Website, aplikasi, dan konten IT" />
 
-<br/><br/>
+### Halo, saya Raihan 👋
 
-<a href="https://instagram.com/techreyy_"><img src="./.github/instagram.svg" height="64" alt="Instagram @techreyy_" /></a>    <a href="https://www.tiktok.com/@techreyy_"><img src="./.github/tiktok.svg" height="64" alt="TikTok @techreyy_" /></a>
+Saya bikin website, aplikasi, dan sistem untuk usaha, yayasan, dan kampus. Di sela itu saya berbagi soal dunia IT di [@techreyy_](https://www.tiktok.com/@techreyy_).
+<br/><sub>I build websites, apps, and systems. Based in Southeast Sulawesi, Indonesia.</sub>
 
-<br/><br/>
+## Website yang saya buat
 
-<img src="./.github/marquee.svg" width="100%" alt="Software Developer · Web Developer · Cyber Security · Photographer" />
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://wutaget.store"><img src="./.github/karya-wutaget.png" width="100%" alt="Halaman depan WUTaGET" /></a><br/><b><a href="https://wutaget.store">WUTaGET</a></b><br/>Platform tiket acara: bayar QRIS, e-ticket lewat email, pindai QR di pintu masuk.<br/><sub>Laravel, Vue, PostgreSQL</sub></td>
+<td width="50%" valign="top"><a href="https://pettadesain.id"><img src="./.github/karya-petta.png" width="100%" alt="Halaman depan Petta Desain" /></a><br/><b><a href="https://pettadesain.id">Petta Desain</a></b><br/>Situs konsultan arsitektur di Kendari, lengkap dengan portofolio dan panel admin.<br/><sub>Next.js, TypeScript, PostgreSQL</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://udukolaborasi.or.id"><img src="./.github/karya-udu.png" width="100%" alt="Halaman depan Udu Kolaborasi Global" /></a><br/><b><a href="https://udukolaborasi.or.id">Udu Kolaborasi Global</a></b><br/>Situs yayasan di Wakatobi dalam dua bahasa, beserta sistem sekolahnya.<br/><sub>Laravel, Filament</sub></td>
+<td width="50%" valign="top"><a href="https://techreydigital.store"><img src="./.github/karya-techrey.png" width="100%" alt="Halaman depan Techrey Digital" /></a><br/><b><a href="https://techreydigital.store">Techrey Digital</a></b><br/>Jasa pembuatan website dan aplikasi milik saya, dari pesanan sampai revisi.<br/><sub>React, TypeScript</sub></td>
+</tr>
+</table>
 
-<br/><br/>
+## ReyLand
 
-<img src="./.github/about.svg" width="100%" alt="neofetch — Ahmad Raihan Al-Biruni" />
+**Dynamic Island untuk Windows 10 dan 11, gratis.** Musik dan lirik, notifikasi, jadwal sholat, kalender, dan timer di tepi atas layar. Sudah diunduh lebih dari 22 ribu kali.
 
-<br/><br/>
+<a href="https://techreyy.github.io/ReyLand/"><img src="./.github/reyland.png" width="100%" alt="Tampilan ReyLand: pemutar musik, kalender dan tugas, serta dock" /></a>
 
-<img src="./.github/t-stack.svg" width="100%" alt="Stack" /> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,php,laravel&theme=dark&perline=10" /> <br/> <img src="https://skillicons.dev/icons?i=python,java,cpp,mysql,linux,kali,bash,docker,git,figma&theme=dark&perline=10" /> <br/> <img src="https://skillicons.dev/icons?i=vscode,github,ps,ai,pr,ae&theme=dark&perline=10" />
+<sub>Dock di gambar termasuk ReyLand Pro.</sub>
 
-<br/><br/>
+[![Unduh ReyLand](https://img.shields.io/badge/Unduh_ReyLand-7CF7FF?style=for-the-badge)](https://techreyy.github.io/ReyLand/)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-0B2C34?style=for-the-badge)](https://apps.microsoft.com/detail/9N9L2WDMKJRG)
+[![Bintang ReyLand](https://img.shields.io/github/stars/techreyy/ReyLand?style=for-the-badge&label=Bintang&labelColor=0B2C34&color=0E7490)](https://github.com/techreyy/ReyLand/stargazers)
 
-<img src="./.github/t-stats.svg" width="100%" alt="Stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB&show_icons=true&rank_icon=github&border_radius=18&bg_color=0E1730&border_color=E6ECFF&title_color=E6ECFF&icon_color=3D7BFF&text_color=8D9BC2&ring_color=D4F53C" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB&layout=compact&border_radius=18&bg_color=0E1730&border_color=E6ECFF&title_color=E6ECFF&text_color=8D9BC2" /> <img width="100%" src="https://streak-stats.demolab.com?user=USERNAME_GITHUB&border_radius=18&background=0E1730&border=E6ECFF&stroke=3D7BFF&ring=3D7BFF&fire=D4F53C&currStreakNum=E6ECFF&sideNums=E6ECFF&currStreakLabel=D4F53C&sideLabels=8D9BC2&dates=8D9BC2" />
+## Mau dibuatkan website?
 
-<br/><br/>
+Saya terima pembuatan **landing page** dan **toko online**. Ceritakan kebutuhanmu lewat DM Instagram.
 
-<img src="./.github/t-snake.svg" width="100%" alt="Contribution Snake" /> <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/USERNAME_GITHUB/USERNAME_GITHUB/output/snake.svg" />
+[![DM Instagram](https://img.shields.io/badge/DM_Instagram-@techreyy__-7CF7FF?style=for-the-badge&logo=instagram&logoColor=7CF7FF&labelColor=0B2C34)](https://instagram.com/techreyy_)
+[![TikTok](https://img.shields.io/badge/TikTok-@techreyy__-0B2C34?style=for-the-badge&logo=tiktok&logoColor=7CF7FF&labelColor=0B2C34)](https://www.tiktok.com/@techreyy_)
 
-<br/><br/>
+## Yang biasa saya pakai
 
-<sub><code>BUILD THINGS · BREAK THINGS · SHOOT MOMENTS</code></sub>
+![Laravel](https://img.shields.io/badge/Laravel-0B2C34?style=for-the-badge&logo=laravel&logoColor=7CF7FF)
+![Vue](https://img.shields.io/badge/Vue-0B2C34?style=for-the-badge&logo=vuedotjs&logoColor=7CF7FF)
+![Next.js](https://img.shields.io/badge/Next.js-0B2C34?style=for-the-badge&logo=nextdotjs&logoColor=7CF7FF)
+![React](https://img.shields.io/badge/React-0B2C34?style=for-the-badge&logo=react&logoColor=7CF7FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B2C34?style=for-the-badge&logo=typescript&logoColor=7CF7FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B2C34?style=for-the-badge&logo=postgresql&logoColor=7CF7FF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B2C34?style=for-the-badge&logo=tailwindcss&logoColor=7CF7FF)
+![.NET](https://img.shields.io/badge/.NET-0B2C34?style=for-the-badge&logo=dotnet&logoColor=7CF7FF)
 
-</div>
+## Jejak commit saya
+
+<img src="https://raw.githubusercontent.com/techreyy/techreyy/output/robot.svg" width="100%" alt="Maskot ReyLand memakan kotak kontribusi GitHub saya" />
