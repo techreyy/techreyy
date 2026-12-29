@@ -1,4 +1,4 @@
-name: Maskot pemakan commit
+name: Commit Island
 
 on:
   schedule:
@@ -16,11 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - name: Buat gambar
-        run: node .github/robot.mjs "${{ github.repository_owner }}" dist/robot.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: techreyy/commit-island@v1
       - name: Simpan ke branch output
         uses: crazy-max/ghaction-github-pages@v4
         with:
