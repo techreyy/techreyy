@@ -50,6 +50,6 @@ Saya terima pembuatan **landing page** dan **toko online**. Ceritakan kebutuhanm
 
 ## Jejak commit saya
 
-<img src="https://raw.githubusercontent.com/techreyy/techreyy/output/island.svg" width="100%" alt="Island memakan kotak kontribusi GitHub saya" />
+<img src="https://raw.githubusercontent.com/techreyy/techreyy/output/island.svg" width="100%" alt="Island mengambil kotak kontribusi GitHub saya" />
 
 <sub>Mau pasang di profilmu juga? Pakai [Commit Island](https://github.com/techreyy/commit-island).</sub>
